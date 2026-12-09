@@ -8,9 +8,9 @@ Este trabalho implementa os módulos **obrigatórios** do enunciado: Módulo 1 (
 
 **Grupo XX**
 
-- [NOME 1] – [MATRÍCULA]
-- [NOME 2] – [MATRÍCULA]
-- [NOME 3] – [MATRÍCULA]
+- [Gabriel Barony Menezes] – [24.1.4004]
+- [Samuel Braga Marques] – [MATRÍCULA]
+- [Thiago Martins Zanete] – [24.1.4005]
 
 ## 2. Tecnologia gráfica utilizada
 
@@ -22,17 +22,10 @@ Este trabalho implementa os módulos **obrigatórios** do enunciado: Módulo 1 (
 
 | Biblioteca | Versão testada | Uso |
 |---|---|---|
-| Python | [VERSÃO] (mínimo 3.10) | linguagem |
-| NumPy | [VERSÃO] | cálculo numérico |
-| Matplotlib | [VERSÃO] | figuras dos módulos didáticos |
-| PyVista | [VERSÃO] | leitura do VTK, janela, câmera, desenho |
-
-Para preencher as versões, dentro do ambiente virtual:
-
-```bash
-python --version
-pip freeze | grep -iE "numpy|matplotlib|pyvista|vtk"
-```
+| Python | [3.12.3] (mínimo 3.10) | linguagem |
+| NumPy | [2.5.4] | cálculo numérico |
+| Matplotlib | [3.11.2] | figuras dos módulos didáticos |
+| PyVista | [0.49.2] | leitura do VTK, janela, câmera, desenho |
 
 ## 4. Instruções de instalação
 
@@ -63,7 +56,6 @@ Grupo_XX/
 ├── figures/        imagens geradas pelos programas (criada automaticamente)
 ├── report/         relatorio.tex, relatorio.pdf, figures/
 ├── presentation/   apresentacao.tex, apresentacao.pdf, figures/
-├── demo/           video.gif (opcional)
 └── README.md
 ```
 
