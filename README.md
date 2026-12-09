@@ -9,7 +9,7 @@ Este trabalho implementa os módulos **obrigatórios** do enunciado: Módulo 1 (
 **Grupo XX**
 
 - [Gabriel Barony Menezes] – [24.1.4004]
-- [Samuel Braga Marques] – [MATRÍCULA]
+- [Samuel Braga Marques] – [24.1.4031]
 - [Thiago Martins Zanete] – [24.1.4005]
 
 ## 2. Tecnologia gráfica utilizada
